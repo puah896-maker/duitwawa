@@ -1,0 +1,2 @@
+# Wawa's Money Diary — MVP
+Static HTML/CSS/JS, IndexedDB. Upload files to GitHub repository root and enable Pages from main/root. No build required. Data stays in browser; backup regularly. OCR loads Tesseract.js from CDN and processes images locally; manual entry is required after OCR. No cloud sync, PIN, PDF/XLSX export, automated bill reconciliation, full transaction editing, split transactions, or full inventory workflows yet. Budget dates use a four-week cycle. Initial balances are zero. No actual user transactions are included. Browser/device testing still required.
